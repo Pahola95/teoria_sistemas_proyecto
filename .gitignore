@@ -1,0 +1,14 @@
+# Entorno virtual (no se sube, se recrea con requirements.txt)
+venv/
+
+# Cache de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
