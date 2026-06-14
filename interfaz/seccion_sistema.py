@@ -36,9 +36,9 @@ def mostrar(imagen_rgb, salida_visual, nombre_filtro):
     info_filtro = CATALOGO_FILTROS[nombre_filtro]
 
     st.markdown(
-        "Vision de conjunto del modelo de Teoria de Sistemas aplicado al "
+        "Visión de conjunto del modelo de Teoria de Sistemas aplicado al "
         f"filtro seleccionado (**{nombre_filtro}**). De izquierda a derecha: "
-        "la senal que entra, el sistema que la transforma y la senal que sale."
+        "la señal que entra, el sistema que la transforma y la señal que sale."
     )
 
     col_entrada, col_sistema, col_salida = st.columns(3)
@@ -50,7 +50,7 @@ def mostrar(imagen_rgb, salida_visual, nombre_filtro):
             use_container_width=True,
         )
         st.caption(
-            "Senal de entrada: la imagen original cargada por el usuario, "
+            "Señal de entrada: la imagen original cargada por el usuario, "
             "sin ningun procesamiento."
         )
 
@@ -67,14 +67,14 @@ def mostrar(imagen_rgb, salida_visual, nombre_filtro):
             use_container_width=True,
         )
         st.caption(
-            "Senal de salida: la imagen ya transformada por el sistema "
+            "Señal de salida: la imagen ya transformada por el sistema "
             "seleccionado."
         )
 
     st.success(
         "**Explicacion tecnica de la comparacion.** "
         + _descripcion_operacion(info_filtro).replace("**", "")
-        + " La entrada y la salida son la misma senal antes y despues de "
+        + " La entrada y la salida son la misma señal antes y despues de "
         "atravesar el sistema, que es justamente el modelo entrada-sistema-"
         "salida de la Teoria de Sistemas."
     )

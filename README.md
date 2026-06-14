@@ -1,4 +1,4 @@
-# 🔬 SIGMA Vision
+# 🔬 SIGMA Visión
 
 Analizador visual de señales 2D mediante convolución, filtros y análisis espectral.
 

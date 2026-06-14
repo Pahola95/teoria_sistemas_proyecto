@@ -2,7 +2,7 @@
 Modulo de carga y preparacion de la imagen de entrada.
 
 En terminos de Teoria de Sistemas, este modulo se encarga de obtener la
-"senal de entrada" x[m, n]: una imagen digital que representamos como una
+"señal de entrada" x[m, n]: una imagen digital que representamos como una
 matriz bidimensional de valores de intensidad.
 """
 
@@ -34,7 +34,7 @@ def a_escala_de_grises(imagen_rgb):
     """
     Convierte una imagen RGB a escala de grises.
 
-    Tratamos la imagen como una senal bidimensional de una sola componente.
+    Tratamos la imagen como una señal bidimensional de una sola componente.
     Se usa la combinacion lineal estandar (luminancia ITU-R BT.601):
 
         Y = 0.299 R + 0.587 G + 0.114 B
@@ -56,7 +56,7 @@ def a_escala_de_grises(imagen_rgb):
     canal_verde = imagen_rgb[:, :, 1].astype(np.float64)
     canal_azul = imagen_rgb[:, :, 2].astype(np.float64)
 
-    # Combinacion lineal ponderada -> senal de intensidad 2D.
+    # Combinacion lineal ponderada -> señal de intensidad 2D.
     imagen_gris = 0.299 * canal_rojo + 0.587 * canal_verde + 0.114 * canal_azul
     return imagen_gris
 
@@ -67,7 +67,7 @@ def normalizar_para_mostrar(matriz):
 
     Despues de aplicar filtros, los valores pueden salirse del rango [0, 255]
     o volverse negativos (por ejemplo en deteccion de bordes). Esta funcion
-    reescala linealmente la senal para que pueda mostrarse como imagen.
+    reescala linealmente la señal para que pueda mostrarse como imagen.
 
     Parametros
     ----------

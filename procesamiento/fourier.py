@@ -1,9 +1,9 @@
 """
 Modulo de analisis espectral mediante la Transformada de Fourier 2D.
 
-La Transformada de Fourier descompone la imagen (senal en el dominio del
+La Transformada de Fourier descompone la imagen (señal en el dominio del
 espacio) en sus componentes de frecuencia. Permite ver "de que esta hecha"
-la senal:
+la señal:
 
 - El centro del espectro representa las BAJAS frecuencias (zonas suaves,
   el tono general de la imagen).
@@ -13,7 +13,7 @@ la senal:
 Ademas del espectro, este modulo permite FILTRAR en el dominio de la
 frecuencia: enmascarando el espectro se construyen filtros pasa bajas y
 pasa altas "ideales", una forma alternativa (no por convolucion espacial)
-de aplicar un sistema sobre la senal.
+de aplicar un sistema sobre la señal.
 
 --------------------------------------------------------------------------
 FUNDAMENTO MATEMATICO
@@ -82,7 +82,7 @@ def espectro_magnitud(imagen_gris):
     Parametros
     ----------
     imagen_gris : numpy.ndarray
-        Senal de entrada 2D en escala de grises (alto, ancho), tipo float.
+        Señal de entrada 2D en escala de grises (alto, ancho), tipo float.
 
     Retorna
     -------
@@ -170,7 +170,7 @@ def _filtrar_en_frecuencia(imagen_gris, fraccion, pasa_altas):
     Parametros
     ----------
     imagen_gris : numpy.ndarray
-        Senal de entrada 2D en escala de grises.
+        Señal de entrada 2D en escala de grises.
     fraccion : float
         Radio de corte como fraccion de la dimension menor de la imagen
         (por ejemplo 0.12 = 12 %). Define la frecuencia de corte: cuanto
@@ -184,7 +184,7 @@ def _filtrar_en_frecuencia(imagen_gris, fraccion, pasa_altas):
         Imagen filtrada (parte real), matriz 2D de valores reales sin
         normalizar, del mismo tamano que la entrada.
     """
-    # 1. Pasamos la senal al dominio de la frecuencia y centramos el DC.
+    # 1. Pasamos la señal al dominio de la frecuencia y centramos el DC.
     #    Resultado: espectro complejo F(u, v) centrado.
     espectro_centrado = np.fft.fftshift(np.fft.fft2(imagen_gris))
 
@@ -232,12 +232,12 @@ def reconstruir_desde_fourier(imagen_gris):
     espacial. Si todo es correcto, recupera la imagen original.
 
     Sirve como demostracion didactica de que la FFT no pierde informacion:
-    la imagen y su espectro son dos representaciones de la misma senal.
+    la imagen y su espectro son dos representaciones de la misma señal.
 
     Parametros
     ----------
     imagen_gris : numpy.ndarray
-        Senal de entrada 2D en escala de grises.
+        Señal de entrada 2D en escala de grises.
 
     Retorna
     -------

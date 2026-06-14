@@ -1,5 +1,5 @@
 """
-SIGMA Vision - Analizador visual de senales 2D
+SIGMA Visión - Analizador visual de senales 2D
 ==============================================
 
 Proyecto Final - Curso de Teoria de Sistemas
@@ -33,7 +33,7 @@ from interfaz import (
 # CONFIGURACION DE PAGINA
 # ---------------------------------------------------------------------------
 st.set_page_config(
-    page_title="SIGMA Vision",
+    page_title="SIGMA Visión",
     page_icon="🔬",
     layout="wide",
 )
@@ -53,7 +53,7 @@ INTEGRANTES = [
 # BARRA LATERAL
 # ---------------------------------------------------------------------------
 with st.sidebar:
-    st.title("🔬 SIGMA Vision")
+    st.title("🔬 SIGMA Visión")
     st.caption("Analizador visual de senales 2D")
     st.markdown("**Teoria de Sistemas**")
     st.markdown("Universidad de Occidente")
@@ -85,11 +85,11 @@ with st.sidebar:
 # ---------------------------------------------------------------------------
 # ENCABEZADO
 # ---------------------------------------------------------------------------
-st.title("SIGMA Vision: la imagen como senal bidimensional")
+st.title("SIGMA Visión: la imagen como señal bidimensional")
 st.markdown(
     "Este es el modelo de **Teoria de Sistemas** aplicado a una imagen: "
-    "la imagen es la **senal de entrada**, el filtro es el **sistema** y "
-    "el resultado es la **senal de salida**."
+    "la imagen es la **señal de entrada**, el filtro es el **sistema** y "
+    "el resultado es la **señal de salida**."
 )
 st.latex(
     r"x[m,n] \;\longrightarrow\; \boxed{\,h[m,n]\,} "
@@ -109,15 +109,15 @@ if archivo is None:
     st.info("👈 Sube una imagen en la barra lateral para comenzar el analisis.")
     st.markdown(
         "#### Que vas a ver al cargar una imagen\n"
-        "1. **Imagen original** (senal de entrada en color).\n"
-        "2. **Escala de grises** (senal de intensidad 2D).\n"
+        "1. **Imagen original** (señal de entrada en color).\n"
+        "2. **Escala de grises** (señal de intensidad 2D).\n"
         "3. **Imagen filtrada** por convolucion (salida del sistema).\n"
         "4. **Pasa bajas, pasa altas y deteccion de bordes**.\n"
         "5. **Espectro de Fourier** (analisis en frecuencia).\n"
         "6. **Comparacion** entrada → sistema → salida."
     )
 else:
-    # Preparacion de la senal.
+    # Preparacion de la señal.
     imagen_rgb = mod_imagen.cargar_imagen(archivo)
     imagen_gris = mod_imagen.a_escala_de_grises(imagen_rgb)
 

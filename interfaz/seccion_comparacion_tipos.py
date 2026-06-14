@@ -15,7 +15,7 @@ def mostrar(imagen_gris):
     st.header("3. Pasa bajas, pasa altas y deteccion de bordes")
     st.markdown(
         "Comparacion de los tres tipos de sistema requeridos, aplicados a "
-        "la misma senal de entrada."
+        "la misma señal de entrada."
     )
 
     resultado_pasa_bajas = convolucion_2d(imagen_gris, kernel_gaussiano(5, 1.0))

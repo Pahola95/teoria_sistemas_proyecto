@@ -1,5 +1,5 @@
 """
-Paquete de procesamiento de senales 2D para SIGMA Vision.
+Paquete de procesamiento de senales 2D para SIGMA Visión.
 
 Estructura de responsabilidades:
 

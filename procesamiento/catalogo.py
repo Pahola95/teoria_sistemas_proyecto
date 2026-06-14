@@ -164,14 +164,14 @@ def aplicar_filtro(imagen_gris, nombre_filtro):
     Parametros
     ----------
     imagen_gris : numpy.ndarray
-        Senal de entrada 2D en escala de grises.
+        Señal de entrada 2D en escala de grises.
     nombre_filtro : str
         Clave existente en CATALOGO_FILTROS.
 
     Retorna
     -------
     numpy.ndarray
-        Senal de salida 2D (valores reales, sin normalizar).
+        Señal de salida 2D (valores reales, sin normalizar).
     """
     info_filtro = CATALOGO_FILTROS[nombre_filtro]
     metodo = info_filtro["metodo"]

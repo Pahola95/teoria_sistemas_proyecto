@@ -5,7 +5,7 @@ Responsabilidad unica: construir las matrices (respuestas al impulso) de cada
 tipo de filtro. No aplica nada, no conoce la interfaz ni el catalogo.
 
 Cada kernel es la "identidad" de un sistema LTI: define completamente su
-comportamiento sobre cualquier senal de entrada.
+comportamiento sobre cualquier señal de entrada.
 """
 
 import numpy as np
